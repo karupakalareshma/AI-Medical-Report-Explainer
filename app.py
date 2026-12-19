@@ -18,12 +18,7 @@ st.set_page_config(
 
 st.title("🩺 AI Medical Report Explainer")
 
-st.write(
-    "Upload your medical report to extract and analyse "
-    "your laboratory test results."
-)
 
-st.title("🩺 AI Medical Report Explainer")
 
 st.write(
     "Upload your medical report to extract and analyse "
