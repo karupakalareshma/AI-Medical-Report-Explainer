@@ -23,9 +23,11 @@ st.write(
     "your laboratory test results."
 )
 
-st.info(
-    "Educational use only. This application does not "
-    "provide medical diagnosis or replace a doctor."
+st.title("🩺 AI Medical Report Explainer")
+
+st.write(
+    "Upload your medical report to extract and analyse "
+    "your laboratory test results."
 )
 
 
@@ -206,5 +208,5 @@ if uploaded_file is not None:
 
 
 st.caption(
-    "AI Medical Report Explainer | Student Project"
+    "AI Medical Report Explainer"
 )
